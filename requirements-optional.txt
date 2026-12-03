@@ -1,0 +1,2 @@
+stable-ts>=2.16.0
+demucs>=4.0.0

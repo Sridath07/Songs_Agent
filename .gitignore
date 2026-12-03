@@ -1,0 +1,17 @@
+# Secrets & runtime config
+config/server.json
+
+# Runtime working & output directories
+.tmp/
+logs/
+ready_to_post/
+output/
+
+# Python / IDE / pytest artifacts
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.DS_Store
+Thumbs.db

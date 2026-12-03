@@ -1,0 +1,67 @@
+{
+  "active_look": "Meherr Dark (Default)",
+  "backdrop": "blur",
+  "solid_bg_color": "#08080a",
+  "blur_sigma": 35,
+  "blur_brightness": -0.35,
+  "blur_saturation": 0.8,
+  "rounded_corners": true,
+  "corner_radius": 28,
+  "feather_px": 12,
+  "smart_crop": false,
+  "brightness": -0.06,
+  "contrast": 1.08,
+  "saturation": 0.9,
+  "colorbalance_bs": 0.03,
+  "colorbalance_gs": -0.01,
+  "colorbalance_rs": -0.02,
+  "lut_path": "",
+  "vignette_enabled": true,
+  "vignette_angle": "PI/5",
+  "unsharp_amount": 0.4,
+  "grain": 16,
+  "hook_enabled": true,
+  "hook_text": "",
+  "watermark_enabled": true,
+  "watermark_text": "@meherr.verse",
+  "watermark_alpha": 0.35,
+  "loop_crossfade": false,
+  "looks": {
+    "Meherr Dark (Default)": {
+      "brightness": -0.06,
+      "contrast": 1.08,
+      "saturation": 0.9,
+      "colorbalance_bs": 0.03,
+      "colorbalance_gs": -0.01,
+      "colorbalance_rs": -0.02,
+      "grain": 16
+    },
+    "Noir": {
+      "brightness": -0.1,
+      "contrast": 1.22,
+      "saturation": 0.15,
+      "colorbalance_bs": 0.02,
+      "colorbalance_gs": 0.0,
+      "colorbalance_rs": -0.02,
+      "grain": 20
+    },
+    "Warm Ember": {
+      "brightness": -0.05,
+      "contrast": 1.1,
+      "saturation": 0.95,
+      "colorbalance_bs": -0.03,
+      "colorbalance_gs": 0.01,
+      "colorbalance_rs": 0.05,
+      "grain": 15
+    },
+    "Cold Teal": {
+      "brightness": -0.07,
+      "contrast": 1.12,
+      "saturation": 0.85,
+      "colorbalance_bs": 0.06,
+      "colorbalance_gs": -0.02,
+      "colorbalance_rs": -0.05,
+      "grain": 14
+    }
+  }
+}

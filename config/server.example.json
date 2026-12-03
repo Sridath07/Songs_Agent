@@ -1,0 +1,25 @@
+{
+  "telegram_token": "PASTE_YOUR_BOTFATHER_TOKEN_HERE",
+  "allowed_user_ids": [
+    123456789
+  ],
+  "ready_to_post_dir": "ready_to_post",
+  "telegram_target_mb": 45,
+  "notify_on_start": true,
+  "auto_update_ytdlp": false,
+  "one_tap": {
+    "duration": 30,
+    "hook_text": true,
+    "loop": false,
+    "subtitles_default": false,
+    "pick_before_render": false,
+    "backdrop": "blur",
+    "grain": 16
+  },
+  "subtitles": {
+    "isolate_vocals": false,
+    "min_confidence": 60,
+    "default_style": "gold",
+    "default_pos": "below"
+  }
+}
